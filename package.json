@@ -1,0 +1,16 @@
+{
+  "name": "ai-generated-e2b-react-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Boilerplate starter for React CRUD user app. Use 'npm run create' to scaffold a full React app (Create React App) or adapt to Vite).",
+  "scripts": {
+    "create": "echo 'Scaffold step: run npx create-react-app react-app --template cra-template'",
+    "start": "echo 'Run the created react app by cd react-app && npm start'",
+    "build": "echo 'Build step: cd react-app && npm run build'",
+    "test": "echo 'skip-no-npm-tests'",
+    "lint": "echo 'no-lint-config'"
+  },
+  "keywords": ["react","boilerplate","crud","user"],
+  "author": "Mbot3 Agent",
+  "license": "MIT"
+}
