@@ -1,0 +1,63 @@
+{
+  "name": "American AI Fund",
+  "symbol": "AAIF",
+  "description": "The American AI Fund is the first tokenized infrastructure asset backing the United States' national artificial intelligence rollout. As AI demand surges, compute, energy, and data infrastructure are becoming the most critical resources on earth. $AAIF consolidates the revenue from these pillars into a single on-chain asset for America's AI backbone. Backed by the architects of the AI revolution.",
+  "image": "https://gateway.pinata.cloud/ipfs/bafkreifau2r6neeejfhssknocsbzdy5kyhxaso44utd2t5qvk6zwrwueyy",
+  "website": "https://aaif.global",
+  "twitter": "",
+  "telegram": "",
+  "attributes": [],
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://gateway.pinata.cloud/ipfs/bafkreifau2r6neeejfhssknocsbzdy5kyhxaso44utd2t5qvk6zwrwueyy"
+      }
+    ]
+  },
+  "nft_story": "American AI Fund (AAIF) is a provenance-first collection representing fractionalized infrastructure commitments to the national AI rollout. Each token encodes metadata linking to governance, economic share, and creative assets produced by the fund.",
+  "music_metadata": {
+    "format": "onchain-music-v1",
+    "title": "AAIF Anthem",
+    "artist": "American AI Fund",
+    "album": "AAIF Collections",
+    "track_number": 1,
+    "year": 2026,
+    "duration": "03:12",
+    "genre": "Ambient / Electronic",
+    "lyrics": {
+      "language": "en",
+      "text": "We build the backbone, compute and light, a future wired for thinking bright..."
+    },
+    "credits": {
+      "composer": "AI Collective",
+      "producer": "AAIF Studios",
+      "engineer": "OnChain Audio Lab",
+      "publisher": "American AI Fund"
+    },
+    "files": [
+      {
+        "uri": "ipfs://bafybeiaonchainaudioexample/aaif-anthem.mp3",
+        "type": "audio/mpeg"
+      },
+      {
+        "uri": "ipfs://bafybeilyrics/aaif-anthem.txt",
+        "type": "text/plain"
+      }
+    ],
+    "onchain_links": {
+      "manifest": "ipfs://bafybeionchainmanifest/aaif-music-manifest.json",
+      "smart_contract": "https://etherscan.io/address/0xexample"
+    },
+    "attributes": [
+      {
+        "trait_type": "mood",
+        "value": "uplifting"
+      },
+      {
+        "trait_type": "bpm",
+        "value": 95
+      }
+    ]
+  }
+}
